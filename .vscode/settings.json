@@ -1,7 +1,7 @@
 {
   // UI & Theme
   "workbench.colorTheme": "Dark Modern",
-  "workbench.iconTheme": "vscode-modern-color-icons",
+  "workbench.iconTheme": "material-icon-theme",
   "window.titleBarStyle": "custom",
   "editor.roundedSelection": true,
   "editor.renderWhitespace": "none",
