@@ -1,0 +1,37 @@
+{
+  // UI & Theme
+  "workbench.colorTheme": "Dark Modern",
+  "workbench.iconTheme": "vscode-modern-color-icons",
+  "window.titleBarStyle": "custom",
+  "editor.roundedSelection": true,
+  "editor.renderWhitespace": "none",
+
+  // Font with ligatures for a modern coding look
+  "editor.fontFamily": "'JetBrains Mono', 'Cascadia Code', 'Consolas', 'monospace'",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 14,
+
+  // Formatting (rustfmt via rust-analyzer)
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "rust-lang.rust-analyzer",
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer",
+    "editor.formatOnSave": true
+  },
+
+  // Rust tooling
+  "rust-analyzer.check.command": "clippy",
+  "rust-analyzer.check.extraArgs": ["--workspace", "--", "-D", "warnings"],
+  "rust-analyzer.check.allTargets": true,
+  "rust-analyzer.linkedProjects": [],
+
+  // Files
+  "files.trimTrailingWhitespace": true,
+  "files.insertFinalNewline": true,
+  "files.encoding": "utf8",
+
+  // Breadcrumbs & minimap
+  "breadcrumbs.enabled": true,
+  "editor.minimap.enabled": true,
+  "editor.minimap.renderCharacters": false
+}
